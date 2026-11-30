@@ -1,5 +1,5 @@
 ﻿SARELA TOOLS - LICENCIA DE USO Y AVISO LEGAL
-Versión 3 de la licencia · 22 de noviembre de 2026
+Versión 5 de la licencia · 29 de noviembre de 2026
 
 Copyright © 2026 DGira Tools. Todos los derechos reservados.
 
@@ -39,15 +39,16 @@ El programa hace cambios profundos en el sistema: borra archivos, modifica el re
 Te comprometes a usar el programa conforme a la ley. En particular, solo puedes usar las funciones de red (escaneo de equipos y puertos, servicios, redes WiFi y sus contraseñas, cambios de la configuración de red y de la dirección MAC, bloqueos en el cortafuegos y medidas de velocidad) en redes y equipos que sean tuyos o para los que tengas autorización. El autor no se hace responsable del uso indebido que hagas del programa.
 
 7. PRIVACIDAD
-El programa no recoge ni envía datos personales al autor ni a terceros. Tu historial, tus ajustes y tus registros se guardan solo en tu equipo. Algunas funciones se conectan a Internet solo cuando tú lo pides: por ejemplo, la reparación de Windows con DISM, la instalación de programas con winget, la comprobación de la conexión, la consulta de la IP pública (api.ipify.org, ifconfig.me o icanhazip.com), las consultas DNS, Whois y de certificados a los servidores que elijas, la comparación de servidores DNS o abrir la página de donaciones. En esos casos se aplican las condiciones de los servicios a los que se conecta, como los de Microsoft.
+El programa no recoge ni envía datos personales al autor ni a terceros. Tu historial, tus ajustes y tus registros se guardan solo en tu equipo. Algunas funciones se conectan a Internet solo cuando tú lo pides: por ejemplo, la reparación de Windows con DISM, la instalación de programas con winget, la comprobación de la conexión, la consulta de la IP pública (api.ipify.org, ifconfig.me o icanhazip.com), las consultas DNS, Whois y de certificados a los servidores que elijas, la comparación de servidores DNS, la prueba de velocidad de Internet (speed.cloudflare.com) o abrir la página de donaciones. Además, si no lo desactivas en Ajustes, al abrirse comprueba como mucho una vez al día si hay una versión nueva en GitHub (api.github.com); solo se envía la petición normal de cualquier navegador, sin datos tuyos. En esos casos se aplican las condiciones de los servicios a los que se conecta, como los de Microsoft.
 
 8. DONACIONES
-El programa es gratuito. El autor acepta donaciones voluntarias a través de la plataforma Ko-fi (https://ko-fi.com/dgiratools). Una donación es una aportación voluntaria: no es el precio del programa ni de una licencia, no desbloquea funciones y no da derecho a soporte, garantías, actualizaciones ni ningún otro servicio. Los pagos los gestionan Ko-fi y sus proveedores de pago, con sus propias condiciones y política de privacidad; el programa solo abre el enlace en tu navegador y no recoge ningún dato de pago. Si procede alguna devolución, se tramita según las condiciones de Ko-fi.
+El programa es gratuito. El autor acepta donaciones voluntarias a través de PayPal (https://www.paypal.com/donate/?hosted_button_id=J4XZEFA6BLBMW). Una donación es una aportación voluntaria: no es el precio del programa ni de una licencia, no desbloquea funciones y no da derecho a soporte, garantías, actualizaciones ni ningún otro servicio. Los pagos los gestionan PayPal y sus proveedores de pago, con sus propias condiciones y política de privacidad; el programa solo abre el enlace en tu navegador y no recoge ningún dato de pago. Si procede alguna devolución, se tramita según las condiciones de PayPal.
 
 9. COMPONENTES Y MARCAS DE TERCEROS
 El programa incluye elementos de terceros, sujetos a sus propias licencias, cuyo texto está en el anexo al final de este documento:
   - Iconos Lucide (https://lucide.dev), con licencia ISC; algunos proceden del proyecto Feather, con licencia MIT.
   - Lista pública de fabricantes de tarjetas de red (OUI) del IEEE.
+  - Carpeta «sensores» (opcional, para las temperaturas): LibreHardwareMonitorLib, DiskInfoToolkit, RAMSPDToolkit y BlackSharp.Core (Mozilla Public License 2.0), HidSharp (Apache License 2.0) y librerías de Microsoft (MIT). Se distribuyen sin cambios y sus licencias, con el enlace a su código fuente, están en esa misma carpeta. El controlador PawnIO no se incluye: se instala aparte desde su web oficial.
 También usa componentes que ya vienen con Windows (.NET Framework, SQLite de Windows, PowerShell, DISM, winget y otras herramientas del sistema), que se rigen por las condiciones de Microsoft.
 Los programas que se pueden instalar desde el catálogo se descargan de sus fuentes oficiales mediante winget, el gestor de paquetes de Microsoft, y se rigen por sus propias licencias. Sarela Tools no los incluye, no los distribuye y no los modifica.
 Los nombres de programas, servicios, empresas y marcas de terceros que aparecen en el programa (por ejemplo, en el catálogo de instalación, en los servidores DNS o en los navegadores y aplicaciones que limpia) pertenecen a sus respectivos titulares y se usan solo para identificarlos. Su mención no implica ninguna relación, patrocinio ni respaldo.

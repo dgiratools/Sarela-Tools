@@ -1,5 +1,5 @@
 SARELA TOOLS - LICENSE AND LEGAL NOTICE
-License version 3 · 22 November 2026
+License version 5 · 29 November 2026
 
 This is a courtesy translation. The Spanish text (LICENCIA.txt) is the legally binding version; if the two differ, the Spanish version prevails.
 
@@ -41,15 +41,16 @@ The program makes deep changes to the system: it deletes files, modifies the Win
 You agree to use the program in accordance with the law. In particular, you may only use the network features (device and port scanning, services, Wi-Fi networks and their passwords, changes to the network configuration and MAC address, firewall blocks and speed measurements) on networks and computers that are yours or that you are authorised to use. The author is not liable for any misuse of the program.
 
 7. PRIVACY
-The program does not collect or send personal data to the author or to third parties. Your history, settings and logs are stored only on your computer. Some features connect to the Internet only when you ask them to: for example, Windows repair with DISM, installing programs with winget, checking the connection, looking up the public IP (api.ipify.org, ifconfig.me or icanhazip.com), DNS, Whois and certificate lookups on the servers you choose, comparing DNS servers or opening the donations page. In those cases the terms of the services it connects to apply, such as Microsoft's.
+The program does not collect or send personal data to the author or to third parties. Your history, settings and logs are stored only on your computer. Some features connect to the Internet only when you ask them to: for example, Windows repair with DISM, installing programs with winget, checking the connection, looking up the public IP (api.ipify.org, ifconfig.me or icanhazip.com), DNS, Whois and certificate lookups on the servers you choose, comparing DNS servers, the Internet speed test (speed.cloudflare.com) or opening the donations page. In addition, unless you turn it off in Settings, when it starts it checks at most once a day whether there is a new version on GitHub (api.github.com); only the ordinary request any browser makes is sent, with no data about you. In those cases the terms of the services it connects to apply, such as Microsoft's.
 
 8. DONATIONS
-The program is free. The author accepts voluntary donations through the Ko-fi platform (https://ko-fi.com/dgiratools). A donation is a voluntary contribution: it is not the price of the program or of a license, it unlocks no features and it gives no right to support, warranties, updates or any other service. Payments are handled by Ko-fi and its payment providers, under their own terms and privacy policy; the program only opens the link in your browser and collects no payment data. Any refund, where applicable, is handled under Ko-fi's terms.
+The program is free. The author accepts voluntary donations through PayPal (https://www.paypal.com/donate/?hosted_button_id=J4XZEFA6BLBMW). A donation is a voluntary contribution: it is not the price of the program or of a license, it unlocks no features and it gives no right to support, warranties, updates or any other service. Payments are handled by PayPal and its payment providers, under their own terms and privacy policy; the program only opens the link in your browser and collects no payment data. Any refund, where applicable, is handled under PayPal's terms.
 
 9. THIRD-PARTY COMPONENTS AND TRADEMARKS
 The program includes third-party elements, subject to their own licenses, whose text is in the annex at the end of this document:
   - Lucide icons (https://lucide.dev), ISC license; some come from the Feather project, MIT license.
   - The IEEE public list of network card manufacturers (OUI).
+  - The «sensores» folder (optional, for temperatures): LibreHardwareMonitorLib, DiskInfoToolkit, RAMSPDToolkit and BlackSharp.Core (Mozilla Public License 2.0), HidSharp (Apache License 2.0) and Microsoft libraries (MIT). They are distributed unmodified, and their licenses, with a link to their source code, are in that same folder. The PawnIO driver is not included: it is installed separately from its official website.
 It also uses components that come with Windows (.NET Framework, Windows SQLite, PowerShell, DISM, winget and other system tools), which are governed by Microsoft's terms.
 The programs that can be installed from the catalog are downloaded from their official sources through winget, Microsoft's package manager, and are governed by their own licenses. Sarela Tools does not include, distribute or modify them.
 The names of third-party programs, services, companies and trademarks that appear in the program (for example, in the installation catalog, the DNS servers or the browsers and apps it cleans) belong to their respective owners and are used only to identify them. Mentioning them implies no relationship, sponsorship or endorsement.
