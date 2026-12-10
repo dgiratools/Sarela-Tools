@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sarela Tools 3.0 · Herramientas gratis para Windows 10 y 11</title>
+<meta name="description" content="Sarela Tools: limpia, optimiza y repara Windows, gestiona discos, hardware y red, y lleva el trabajo de un taller informático. Gratis, sin anuncios y sin telemetría.">
+<meta property="og:title" content="Sarela Tools 3.0">
+<meta property="og:description" content="Limpia, optimiza y repara Windows 10 y 11 desde una sola app. Gratis, sin anuncios y sin telemetría.">
+<meta property="og:image" content="https://dgiratools.github.io/Sarela-Tools/img/health.webp">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/logo.png">
+<style>
+:root{
+  --navy:#0e183e; --navy2:#1c2e78; --acc:#3352c8; --acc-h:#2943ab; --acc-soft:#e7ebfa; --acc-text:#2e4bbd;
+  --text:#15181d; --muted:#555d6a; --bg:#fff; --surface:#f5f6f8; --border:#dde1e7; --yel:#ffce54;
+  --r:14px; --maxw:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.55;font-size:17px}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--acc-text)}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+html[lang=es] .en, html[lang=en] .es{display:none!important}
+
+/* barra */
+header.top{position:sticky;top:0;z-index:20;background:rgba(14,24,62,.92);backdrop-filter:blur(8px);color:#fff}
+header.top .wrap{display:flex;align-items:center;gap:18px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700;font-size:18px}
+.brand img{width:34px;height:34px}
+nav.links{display:flex;gap:22px;margin-left:auto}
+nav.links a{color:#cdd6f6;text-decoration:none;font-size:15px}
+nav.links a:hover{color:#fff}
+.langsw{display:flex;border:1px solid rgba(255,255,255,.3);border-radius:999px;overflow:hidden}
+.langsw button{background:none;border:0;color:#cdd6f6;font:inherit;font-size:13px;font-weight:600;padding:5px 11px;cursor:pointer}
+.langsw button[aria-pressed=true]{background:#fff;color:var(--navy)}
+
+/* portada */
+.hero{background:radial-gradient(1200px 600px at 15% -10%,#3b5be0 0%,transparent 60%),linear-gradient(180deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:72px 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;text-align:center}
+.hero .logo{width:112px;height:112px;margin:0 auto}
+.hero h1{font-size:clamp(38px,6vw,64px);line-height:1.05;margin:0;letter-spacing:-.02em}
+.hero h1 small{display:block;font-size:.42em;font-weight:600;color:#c9d3f7;letter-spacing:0;margin-top:14px}
+.hero p.lead{font-size:clamp(18px,2.2vw,21px);color:#dbe2fb;max-width:760px;margin:0 auto}
+.cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:17px;border-radius:12px;padding:15px 26px;text-decoration:none;border:2px solid transparent;transition:.15s}
+.btn.primary{background:var(--yel);color:#141c3f}
+.btn.primary:hover{background:#ffd978;transform:translateY(-1px)}
+.btn.ghost{border-color:rgba(255,255,255,.45);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.1)}
+.btn svg{width:20px;height:20px}
+.meta{font-size:14px;color:#b8c4ef}
+.badges{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;padding:0;margin:0;list-style:none}
+.badges li{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);padding:7px 14px;border-radius:999px;font-size:14px;font-weight:600}
+.shot-hero{margin:24px auto 0;max-width:min(980px,100%);border-radius:14px 14px 0 0;box-shadow:0 -6px 50px rgba(0,0,0,.35);overflow:hidden}
+
+section{padding:84px 0}
+section.alt{background:var(--surface)}
+h2{font-size:clamp(30px,4vw,42px);line-height:1.15;margin:0 0 12px;letter-spacing:-.015em}
+.sub{color:var(--muted);font-size:19px;margin:0 0 40px;max-width:760px}
+.center{text-align:center}.center .sub{margin-left:auto;margin-right:auto}
+
+/* funciones */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:22px}
+.card h3{margin:12px 0 6px;font-size:19px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.ico{width:44px;height:44px;border-radius:12px;background:var(--acc-soft);display:grid;place-items:center;color:var(--acc)}
+.ico svg{width:24px;height:24px}
+
+/* novedades */
+.tag{display:inline-block;background:var(--acc);color:#fff;font-size:13px;font-weight:700;letter-spacing:.06em;border-radius:999px;padding:4px 12px}
+.feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:48px;align-items:center;margin-top:64px}
+.feature:nth-of-type(even) .ftext{order:2}
+.feature h3{font-size:30px;margin:12px 0 10px;line-height:1.2}
+.feature p{color:var(--muted);margin:0 0 14px}
+.feature ul{margin:0;padding-left:20px;color:var(--text)}
+.feature li{margin:6px 0}
+.shot{border-radius:12px;overflow:hidden;box-shadow:0 18px 50px rgba(20,30,80,.18);border:1px solid var(--border);background:#fff;cursor:zoom-in}
+.more{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-top:64px;padding:0;list-style:none}
+.more li{background:#fff;border:1px solid var(--border);border-radius:12px;padding:16px 18px;font-size:15.5px}
+.more b{display:block;margin-bottom:2px}
+
+/* galería */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px}
+.gallery figure{margin:0}
+.gallery figcaption{font-size:14.5px;color:var(--muted);margin-top:8px}
+
+/* descarga */
+.dl{background:linear-gradient(180deg,var(--navy2),var(--navy));color:#fff}
+.dl .sub{color:#c9d3f7}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:36px 0;counter-reset:s;padding:0;list-style:none}
+.steps li{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:var(--r);padding:22px 22px 22px 66px;position:relative}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:20px;top:20px;width:32px;height:32px;border-radius:50%;background:var(--yel);color:#141c3f;font-weight:800;display:grid;place-items:center}
+.note{background:rgba(255,206,84,.12);border:1px solid rgba(255,206,84,.4);border-radius:12px;padding:14px 18px;font-size:15.5px;color:#f1f4ff;margin-top:14px}
+.dl code{background:rgba(255,255,255,.12);padding:2px 6px;border-radius:6px;font-size:14px}
+.dl a{color:#fff}
+
+/* privacidad y apoyo */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.box{border:1px solid var(--border);border-radius:var(--r);padding:28px;background:#fff}
+.box h3{margin:0 0 8px;font-size:22px}
+.box p{margin:0 0 12px;color:var(--muted)}
+.btn.pay{background:var(--acc);color:#fff}
+.btn.pay:hover{background:var(--acc-h)}
+
+footer{background:var(--navy);color:#b8c4ef;padding:34px 0;font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center}
+footer a{color:#dbe2fb}
+
+/* visor */
+#lb{position:fixed;inset:0;background:rgba(6,10,28,.88);display:none;align-items:center;justify-content:center;padding:24px;z-index:50;cursor:zoom-out}
+#lb.on{display:flex}
+#lb img{max-width:min(1366px,100%);max-height:100%;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+
+@media (max-width:860px){
+  nav.links{display:none}
+  .langsw{margin-left:auto}
+  .feature,.two{grid-template-columns:minmax(0,1fr);gap:24px}
+  .feature:nth-of-type(even) .ftext{order:0}
+  section{padding:64px 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#"><img src="img/logo.png" alt="">Sarela Tools</a>
+    <nav class="links">
+      <a href="#funciones"><span class="es">Qué hace</span><span class="en">Features</span></a>
+      <a href="#novedades"><span class="es">Novedades</span><span class="en">What's new</span></a>
+      <a href="#capturas"><span class="es">Capturas</span><span class="en">Screenshots</span></a>
+      <a href="#descargar"><span class="es">Descargar</span><span class="en">Download</span></a>
+    </nav>
+    <div class="langsw" role="group" aria-label="Idioma / Language">
+      <button type="button" data-l="es" aria-pressed="true">ES</button>
+      <button type="button" data-l="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <img class="logo" src="img/logo.png" alt="Logo de Sarela Tools">
+    <h1>Sarela Tools 3.0
+      <small class="es">Tu caja de herramientas para Windows 10 y 11</small>
+      <small class="en">Your toolbox for Windows 10 and 11</small>
+    </h1>
+    <p class="lead es">Limpia, optimiza y repara Windows, gestiona discos, hardware y red, y lleva el trabajo de un taller informático, todo desde una sola aplicación.</p>
+    <p class="lead en">Clean, optimize and repair Windows, manage disks, hardware and network, and run a computer repair shop, all from a single app.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/dgiratools/Sarela-Tools/releases/download/v3.0/Sarela-Tools-Setup-3.0.0.exe">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6 11l6 6 6-6M4 21h16"/></svg>
+        <span class="es">Descargar gratis</span><span class="en">Free download</span>
+      </a>
+      <a class="btn ghost" href="https://github.com/dgiratools/Sarela-Tools">
+        <span class="es">Ver en GitHub</span><span class="en">View on GitHub</span>
+      </a>
+    </div>
+    <div class="meta"><span class="es">Versión 3.0 · Instalador de 3,5 MB · Instalada o portable</span><span class="en">Version 3.0 · 3.5 MB installer · Installed or portable</span></div>
+    <ul class="badges">
+      <li class="es">100 % gratis</li><li class="en">100% free</li>
+      <li class="es">Sin anuncios</li><li class="en">No ads</li>
+      <li class="es">Sin telemetría</li><li class="en">No telemetry</li>
+      <li class="es">9 idiomas</li><li class="en">9 languages</li>
+    </ul>
+    <img class="shot-hero" src="img/health.webp" width="1366" height="728" alt="Quick Scan de Sarela Tools">
+  </div>
+</div>
+
+<section id="funciones">
+  <div class="wrap">
+    <h2><span class="es">Todo lo que necesitas, en una sola app</span><span class="en">Everything you need, in one app</span></h2>
+    <p class="sub es">Lo que normalmente harías con una docena de programas. Cada cambio se puede deshacer y nada se borra sin que lo veas antes.</p>
+    <p class="sub en">What usually takes a dozen programs. Every change can be undone and nothing is deleted before you see it.</p>
+    <div class="grid">
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>Quick Scan</h3><p class="es">Revisa el PC con un clic: rastreadores, espacio que sobra, programas que arrancan con Windows y actualizaciones pendientes.</p><p class="en">Check your PC in one click: trackers, wasted space, startup programs and pending updates.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/></svg></div>
+        <h3><span class="es">Limpieza</span><span class="en">Cleanup</span></h3><p class="es">Windows y navegadores (respetando las cookies que quieras), registro con copia, adware, cachés de la nube y más espacio.</p><p class="en">Windows and browsers (keeping the cookies you choose), registry with backup, adware, cloud caches and more space.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg></div>
+        <h3><span class="es">Optimizar Windows</span><span class="en">Optimize Windows</span></h3><p class="es">Perfiles listos, privacidad, rendimiento, barra de tareas, Windows 11 e IA con un interruptor. Modo juego, energía, servicios y procesos.</p><p class="en">Ready-made profiles, privacy, performance, taskbar, Windows 11 and AI toggles. Game mode, power, services and processes.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 005.4-5.4l-2.5 2.5-2.4-.6-.6-2.4 2.5-2.5z"/></svg></div>
+        <h3><span class="es">Reparar Windows</span><span class="en">Repair Windows</span></h3><p class="es">«Mi PC va mal», reparaciones guiadas (DISM, SFC, Windows Update), pantallazos azules, «Qué ha pasado» y puntos de restauración.</p><p class="en">«My PC is acting up», guided repairs (DISM, SFC, Windows Update), blue screens, «What happened» and restore points.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div>
+        <h3><span class="es">Sistema y programas</span><span class="en">System and programs</span></h3><p class="es">Puntuación de seguridad, programas vulnerables, certificados FNMT y DNIe, desinstalador con restos, winget y licencias que caducan.</p><p class="en">Security score, vulnerable programs, digital certificates, uninstaller with leftovers, winget and expiring licenses.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></div>
+        <h3><span class="es">Hardware y monitor</span><span class="en">Hardware and monitor</span></h3><p class="es">Pruebas de pantalla, teclado, sonido y cámara, temperaturas, asesor de ampliación, controladores y monitor en vivo.</p><p class="en">Screen, keyboard, sound and camera tests, temperatures, upgrade advisor, drivers and live monitor.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div>
+        <h3><span class="es">Archivos y unidades</span><span class="en">Files and drives</span></h3><p class="es">Qué ocupa espacio, duplicados, copias y migración, formatear, salud SMART, recuperar archivos, clonar y USB de arranque.</p><p class="en">What takes space, duplicates, backup and migration, format, SMART health, file recovery, cloning and bootable USB.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9a15 15 0 0120 0M5 12.5a10 10 0 0114 0M8.5 16a5 5 0 017 0"/><circle cx="12" cy="19.5" r="1"/></svg></div>
+        <h3><span class="es">Red y WiFi</span><span class="en">Network and WiFi</span></h3><p class="es">Equipos de la red, velocidad, latencia y cortes, WiFi, DNS, calculadora de subredes y asistencia remota.</p><p class="en">Network devices, speed, latency and drops, WiFi, DNS, subnet calculator and remote assistance.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="novedades" class="alt">
+  <div class="wrap">
+    <span class="tag">3.0</span>
+    <h2 style="margin-top:12px"><span class="es">Novedades de la 3.0</span><span class="en">What's new in 3.0</span></h2>
+    <p class="sub es">Más de 60 funciones nuevas desde la 2.0. Estas son las principales.</p>
+    <p class="sub en">More than 60 new features since 2.0. These are the main ones.</p>
+
+    <div class="feature">
+      <div class="ftext">
+        <span class="tag"><span class="es">NOVEDAD</span><span class="en">NEW</span></span>
+        <h3><span class="es">Modo taller</span><span class="en">Repair shop mode</span></h3>
+        <p class="es">Para técnicos y tiendas de informática: cada equipo que entra queda registrado de principio a fin.</p>
+        <p class="en">For technicians and computer shops: every device you take in is tracked from start to finish.</p>
+        <ul class="es"><li>Órdenes con número y estado (recibido, presupuesto, piezas, listo, entregado)</li><li>Resguardo de entrada firmado</li><li>Avisos al cliente por WhatsApp o correo (nunca se envían solos)</li><li>Hoja de trabajo con IVA y garantía, e informes en PDF con tu marca</li><li>Guía de 182 comandos de Windows, también para la consola de recuperación</li></ul>
+        <ul class="en"><li>Job orders with number and status (received, quote, parts, ready, delivered)</li><li>Signed intake receipt</li><li>Customer notices by WhatsApp or email (never sent automatically)</li><li>Work sheet with VAT and warranty, and branded PDF reports</li><li>Guide with 182 Windows commands, including the recovery console</li></ul>
+      </div>
+      <img class="shot" src="img/tecnico.webp" width="1366" height="728" loading="lazy" alt="Técnico › Plantillas de intervención">
+    </div>
+
+    <div class="feature">
+      <div class="ftext">
+        <span class="tag"><span class="es">NOVEDAD</span><span class="en">NEW</span></span>
+        <h3><span class="es">Mapa y seguridad de tu red</span><span class="en">Network map and security</span></h3>
+        <p class="es">Mira qué hay conectado y si tu red es segura, con informes que puedes guardar en PDF.</p>
+        <p class="en">See what's connected and whether your network is safe, with reports you can save as PDF.</p>
+        <ul class="es"><li>Mapa completo: router, doble router, ordenadores, móviles, cámaras, impresoras…</li><li>Revisión de seguridad: cifrado y WPS de la WiFi, DNS manipulado, puertos abiertos a internet</li><li>Cobertura WiFi por habitaciones y errores de cable y puerto</li><li>Ficha para cambiar de router sin perder nada</li></ul>
+        <ul class="en"><li>Full map: router, double router, computers, phones, cameras, printers…</li><li>Security review: WiFi encryption and WPS, hijacked DNS, ports open to the internet</li><li>WiFi coverage room by room and cable and port errors</li><li>Router-change sheet so nothing gets lost</li></ul>
+      </div>
+      <img class="shot" src="img/red-mapa.webp" width="1020" height="540" loading="lazy" alt="Mapa de la red">
+    </div>
+
+    <div class="feature">
+      <div class="ftext">
+        <span class="tag"><span class="es">NOVEDAD</span><span class="en">NEW</span></span>
+        <h3><span class="es">«Mi PC va mal»</span><span class="en">«My PC is acting up»</span></h3>
+        <p class="es">Dices qué le pasa (va lento, se cuelga, no hay internet, salen anuncios, falta espacio, no suena o no imprime) y Sarela Tools revisa las causas más habituales y te propone las soluciones en orden.</p>
+        <p class="en">Tell it what's wrong (slow, freezing, no internet, ads, low space, no sound or not printing) and Sarela Tools checks the usual causes and suggests fixes in order.</p>
+        <p class="es">Y con «Qué ha pasado» ves la cronología de apagados, errores e instalaciones.</p>
+        <p class="en">And «What happened» shows a timeline of shutdowns, errors and installs.</p>
+      </div>
+      <img class="shot" src="img/reparar.webp" width="1366" height="728" loading="lazy" alt="Reparar Windows › Mi PC va mal">
+    </div>
+
+    <ul class="more">
+      <li><b class="es">Instalador nuevo</b><b class="en">New installer</b><span class="es">Instalar, actualizar o crear una copia portable.</span><span class="en">Install, update or create a portable copy.</span></li>
+      <li><b class="es">Se actualiza sola</b><b class="en">Updates itself</b><span class="es">Con un clic, comprobando que la descarga es la oficial.</span><span class="en">In one click, checking the download is the official one.</span></li>
+      <li><b class="es">9 idiomas</b><b class="en">9 languages</b><span class="es">Ahora también catalán, gallego y euskera.</span><span class="en">Now also Catalan, Galician and Basque.</span></li>
+      <li><b class="es">Programas vulnerables</b><b class="en">Vulnerable programs</b><span class="es">Y certificados digitales caducados o por caducar.</span><span class="en">Plus expired or expiring digital certificates.</span></li>
+      <li><b class="es">Notificaciones de webs</b><b class="en">Website notifications</b><span class="es">Quita las de anuncios y estafas en los navegadores.</span><span class="en">Removes ad and scam notifications in browsers.</span></li>
+      <li><b class="es">Instala winget</b><b class="en">Installs winget</b><span class="es">Si falta, para actualizar e instalar programas.</span><span class="en">If missing, to update and install programs.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="capturas">
+  <div class="wrap">
+    <h2><span class="es">Capturas</span><span class="en">Screenshots</span></h2>
+    <p class="sub es">Pulsa en una captura para verla en grande.</p>
+    <p class="sub en">Click a screenshot to see it full size.</p>
+    <div class="gallery">
+      <figure><img class="shot" src="img/limpieza.webp" width="1366" height="728" loading="lazy" alt="Limpieza a medida"><figcaption class="es">Limpieza a medida</figcaption><figcaption class="en">Custom cleanup</figcaption></figure>
+      <figure><img class="shot" src="img/optimizar.webp" width="1366" height="728" loading="lazy" alt="Optimizar Windows"><figcaption class="es">Optimizar Windows › Ajustes</figcaption><figcaption class="en">Optimize Windows › Settings</figcaption></figure>
+      <figure><img class="shot" src="img/sistema.webp" width="1366" height="728" loading="lazy" alt="Sistema › Seguridad"><figcaption class="es">Sistema › Seguridad</figcaption><figcaption class="en">System › Security</figcaption></figure>
+      <figure><img class="shot" src="img/programas.webp" width="1366" height="728" loading="lazy" alt="Programas"><figcaption class="es">Programas › Quitar</figcaption><figcaption class="en">Programs › Remove</figcaption></figure>
+      <figure><img class="shot" src="img/red-seguridad.webp" width="1366" height="728" loading="lazy" alt="Red › Seguridad"><figcaption class="es">Red › Seguridad</figcaption><figcaption class="en">Network › Security</figcaption></figure>
+      <figure><img class="shot" src="img/hardware.webp" width="1366" height="728" loading="lazy" alt="Hardware"><figcaption class="es">Hardware › Pruebas</figcaption><figcaption class="en">Hardware › Tests</figcaption></figure>
+      <figure><img class="shot" src="img/monitor.webp" width="1366" height="728" loading="lazy" alt="Monitor"><figcaption class="es">Monitor › En vivo</figcaption><figcaption class="en">Monitor › Live</figcaption></figure>
+      <figure><img class="shot" src="img/unidades.webp" width="1366" height="728" loading="lazy" alt="Unidades"><figcaption class="es">Unidades › Velocidad</figcaption><figcaption class="en">Drives › Speed</figcaption></figure>
+      <figure><img class="shot" src="img/archivos.webp" width="1366" height="728" loading="lazy" alt="Archivos"><figcaption class="es">Archivos › Espacio</figcaption><figcaption class="en">Files › Space</figcaption></figure>
+      <figure><img class="shot" src="img/guia.webp" width="1366" height="728" loading="lazy" alt="Guía de comandos"><figcaption class="es">Técnico › Guía de comandos</figcaption><figcaption class="en">Technician › Command guide</figcaption></figure>
+      <figure><img class="shot" src="img/ajustes.webp" width="1366" height="728" loading="lazy" alt="Ajustes"><figcaption class="es">Ajustes</figcaption><figcaption class="en">Settings</figcaption></figure>
+      <figure><img class="shot" src="img/health.webp" width="1366" height="728" loading="lazy" alt="Quick Scan"><figcaption>Quick Scan</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="descargar" class="dl">
+  <div class="wrap">
+    <h2><span class="es">Descárgala gratis</span><span class="en">Download it for free</span></h2>
+    <p class="sub es">Para Windows 10 (1903 o posterior) y Windows 11. Necesita .NET Framework 4.8, que ya viene con Windows.</p>
+    <p class="sub en">For Windows 10 (1903 or later) and Windows 11. Requires .NET Framework 4.8, already included in Windows.</p>
+    <a class="btn primary" href="https://github.com/dgiratools/Sarela-Tools/releases/download/v3.0/Sarela-Tools-Setup-3.0.0.exe">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6 11l6 6 6-6M4 21h16"/></svg>
+      <span class="es">Descargar Sarela-Tools-Setup-3.0.0.exe</span><span class="en">Download Sarela-Tools-Setup-3.0.0.exe</span>
+    </a>
+    <ol class="steps">
+      <li class="es">Descarga el instalador y ábrelo.</li><li class="en">Download the installer and open it.</li>
+      <li class="es">Elige <b>Instalar</b> o <b>Portable</b> (en una carpeta o un USB, sin instalar nada en Windows).</li><li class="en">Choose <b>Install</b> or <b>Portable</b> (in a folder or USB drive, nothing installed in Windows).</li>
+      <li class="es">Listo. A partir de ahí se actualiza sola con un clic.</li><li class="en">Done. From then on it updates itself in one click.</li>
+    </ol>
+    <p class="note es"><b>Aviso de SmartScreen:</b> el programa no está firmado digitalmente, así que Windows puede mostrar «Windows protegió su PC». Pulsa <b>Más información › Ejecutar de todas formas</b>.</p>
+    <p class="note en"><b>SmartScreen warning:</b> the program is not code-signed, so Windows may show «Windows protected your PC». Click <b>More info › Run anyway</b>.</p>
+    <p class="note es"><b>¿Tienes la 2.0?</b> Abre el instalador y elige <b>Actualizar</b>, o <b>Portable</b> con la misma carpeta. Tus ajustes, fichas e historial se conservan.</p>
+    <p class="note en"><b>Using 2.0?</b> Open the installer and choose <b>Update</b>, or <b>Portable</b> with the same folder. Your settings, records and history are kept.</p>
+    <p class="meta" style="margin-top:22px">SHA-256: <code>db4503649ab182234c1de056d35bc84a7f4a7928525c0abd12f283a276e66a12</code> · <a href="https://github.com/dgiratools/Sarela-Tools/releases/tag/v3.0"><span class="es">Notas de la versión</span><span class="en">Release notes</span></a></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap two">
+    <div class="box">
+      <h3><span class="es">Tu privacidad, primero</span><span class="en">Your privacy first</span></h3>
+      <p class="es">Sarela Tools no recoge ni envía datos a nadie. Tu historial, tus ajustes y las fichas de tus clientes se guardan solo en tu equipo. Solo se conecta a internet cuando tú lo pides: reparar Windows, instalar programas, el test de velocidad o buscar actualizaciones.</p>
+      <p class="en">Sarela Tools does not collect or send data to anyone. Your history, settings and customer records stay on your computer. It only goes online when you ask it to: repairing Windows, installing programs, the speed test or checking for updates.</p>
+    </div>
+    <div class="box">
+      <h3><span class="es">Apoya el proyecto</span><span class="en">Support the project</span></h3>
+      <p class="es">Todas las funciones son gratis. Si Sarela Tools te ha ahorrado tiempo, puedes hacer un donativo voluntario.</p>
+      <p class="en">Every feature is free. If Sarela Tools saved you time, you can make a voluntary donation.</p>
+      <a class="btn pay" href="https://www.paypal.com/donate/?hosted_button_id=J4XZEFA6BLBMW"><span class="es">Donar con PayPal</span><span class="en">Donate with PayPal</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 DGira Tools</span>
+    <a href="mailto:dgira.tools@gmail.com">dgira.tools@gmail.com</a>
+    <a href="https://github.com/dgiratools/Sarela-Tools">GitHub</a>
+    <a class="es" href="https://github.com/dgiratools/Sarela-Tools/blob/main/LICENCIA.txt">Licencia</a>
+    <a class="en" href="https://github.com/dgiratools/Sarela-Tools/blob/main/LICENSE.txt">License</a>
+    <span class="es">Gratis, no es de código abierto.</span><span class="en">Free to use, not open source.</span>
+  </div>
+</footer>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Captura"><img alt=""></div>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  function setLang(l){
+    root.lang=l;
+    document.querySelectorAll('.langsw button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l)});
+    document.title=l==='es'?'Sarela Tools 3.0 · Herramientas gratis para Windows 10 y 11':'Sarela Tools 3.0 · Free tools for Windows 10 and 11';
+    try{localStorage.setItem('sarela-lang',l)}catch(e){}
+  }
+  var saved=null; try{saved=localStorage.getItem('sarela-lang')}catch(e){}
+  var nav=(navigator.language||'es').slice(0,2).toLowerCase();
+  setLang(saved||(['es','ca','gl','eu'].indexOf(nav)>=0?'es':'en'));
+  document.querySelectorAll('.langsw button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.l)})});
+  var lb=document.getElementById('lb'), li=lb.querySelector('img');
+  document.querySelectorAll('img.shot').forEach(function(im){im.addEventListener('click',function(){li.src=im.src;li.alt=im.alt;lb.classList.add('on')})});
+  lb.addEventListener('click',function(){lb.classList.remove('on')});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on')});
+})();
+</script>
+</body>
+</html>
