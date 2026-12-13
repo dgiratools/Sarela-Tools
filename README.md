@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>⬇ Descargar Sarela Tools 3.1.1</b></a>
+  <a href="../../releases/latest"><b>⬇ Descargar Sarela Tools 3.5</b></a>
   &nbsp;·&nbsp; Windows 10 y 11 &nbsp;·&nbsp; Instalada o portable
 </p>
 
@@ -22,7 +22,7 @@
 
 ## Descarga e instalación
 
-1. Entra en [**Releases**](../../releases/latest) y descarga **`Sarela-Tools-Setup-3.1.1.exe`**.
+1. Entra en [**Releases**](../../releases/latest) y descarga **`Sarela-Tools-Setup-3.5.0.exe`**.
 2. Ábrelo y elige:
    - **Instalar** (o **Actualizar**, si ya la tienes): se instala en Archivos de programa, con acceso en el menú Inicio y en «Aplicaciones instaladas».
    - **Portable**: elige una carpeta (por ejemplo, un USB). No se instala nada en Windows y los datos se guardan junto al programa.
@@ -30,7 +30,7 @@
 
 > **Aviso de Windows SmartScreen:** el programa no está firmado digitalmente, así que Windows puede mostrar «Windows protegió su PC». Pulsa **Más información › Ejecutar de todas formas**.
 
-**Si ya tienes la 3.0:** la app te avisará de la 3.1.1 y se actualiza sola; también puedes abrir el instalador y elegir **Actualizar**.
+**Si ya tienes la 3.0:** la app te avisará de la 3.5 y se actualiza sola; también puedes abrir el instalador y elegir **Actualizar**.
 
 **Si tienes la versión 2.0:** descarga el instalador y elige **Actualizar** (si la tenías instalada) o **Portable** con la **misma carpeta** donde estaba (si la usabas desde un zip o un USB). Tus datos se conservan.
 
@@ -109,7 +109,7 @@ Dudas, fallos o sugerencias: **dgira.tools@gmail.com** o en la pestaña [Issues]
 
 **Sarela Tools** is a free all-in-one toolkit for Windows 10 and 11: Quick Scan with favorites and recent screens, custom and system cleanup (50+ apps and browsers), cloud space saver (OneDrive, iCloud Drive, Dropbox, Box…), registry cleaner with optional backup, adware cleaner, uninstaller with leftovers search, winget updates (it installs winget if missing), browser notification cleanup, startup manager, reversible privacy and performance tweaks, «My PC is acting up» guided troubleshooting, repairs, timeline of what happened, a Security section (score, ransomware protection, BitLocker, vulnerable programs, digital certificates, home network review), hardware tests and temperatures, live monitor, disk tools (format, SMART, file recovery, clone, bootable USB with a customized Windows 11: no TPM/CPU checks, local account), network tools (network map, network security review, WiFi coverage map, cable and port errors, router-change sheet, speed test, subnet calculator) and a full toolkit for repair shops (job orders with status, signed intake receipts, customer notices by WhatsApp or email, branded PDF reports, VAT and warranty, Windows command guide that runs the safe commands and shows their output). The interface is available in Spanish, Catalan, Galician, Basque, English, Portuguese, French, Italian and German.
 
-**Download:** get `Sarela-Tools-Setup-3.1.1.exe` from [Releases](../../releases/latest) and choose *Install* or *Portable*. Already on 3.0? The app offers the update itself. Coming from 2.0? Run the installer and choose *Update* (installed copy) or *Portable* with the same folder: your data is kept. The program is not code-signed, so SmartScreen may warn you: click *More info › Run anyway*. Requires .NET Framework 4.8 (included in Windows 10 1903+ and Windows 11).
+**Download:** get `Sarela-Tools-Setup-3.5.0.exe` from [Releases](../../releases/latest) and choose *Install* or *Portable*. Already on 3.0? The app offers the update itself. Coming from 2.0? Run the installer and choose *Update* (installed copy) or *Portable* with the same folder: your data is kept. The program is not code-signed, so SmartScreen may warn you: click *More info › Run anyway*. Requires .NET Framework 4.8 (included in Windows 10 1903+ and Windows 11).
 
 Free to use, not open source. See [LICENSE.txt](LICENSE.txt) (the Spanish [LICENCIA.txt](LICENCIA.txt) is the binding version). Support: [PayPal](https://www.paypal.com/donate/?hosted_button_id=J4XZEFA6BLBMW) · Contact: dgira.tools@gmail.com
 
