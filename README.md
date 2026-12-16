@@ -75,8 +75,8 @@
 | **Archivos y discos › Herramientas › USB de arranque** (Windows 11 sin TPM) | **Archivos y discos › Espacio** |
 | <img src="capturas/discos.png" alt="Velocidad del disco"> | <img src="capturas/ajustes.png" alt="Ajustes"> |
 | **Archivos y discos › Estado del disco** | **Ajustes** |
-| <img src="capturas/sistema.png" alt="Sistema"> | |
-| **Sistema › Vender o regalar** | |
+
+<p align="center"><img src="capturas/sistema.png" alt="Sistema" width="50%"><br><b>Sistema › Vender o regalar</b></p>
 
 ## Privacidad
 
