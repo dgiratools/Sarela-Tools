@@ -76,8 +76,6 @@
 | <img src="capturas/discos.png" alt="Velocidad del disco"> | <img src="capturas/ajustes.png" alt="Ajustes"> |
 | **Archivos y discos › Estado del disco** | **Ajustes** |
 
-<p align="center"><img src="capturas/sistema.png" alt="Sistema" width="50%"><br><b>Sistema › Vender o regalar</b></p>
-
 ## Privacidad
 
 Sarela Tools no recoge ni envía datos a nadie. Tu historial, tus ajustes, tus clientes y sus fichas se guardan solo en tu equipo. Solo se conecta a Internet cuando tú lo pides (por ejemplo, para reparar Windows con DISM, instalar programas con winget, hacer el test de velocidad, buscar actualizaciones de la app o consultar tu IP pública). Los avisos a clientes nunca se envían solos: la app abre WhatsApp o tu correo con el texto y lo envías tú.
