@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>⬇ Descargar Sarela Tools 3.5</b></a>
+  <a href="../../releases/latest"><b>⬇ Descargar Sarela Tools 3.6</b></a>
   &nbsp;·&nbsp; Windows 10 y 11 &nbsp;·&nbsp; Instalada o portable
 </p>
 
@@ -22,7 +22,7 @@
 
 ## Descarga e instalación
 
-1. Entra en [**Releases**](../../releases/latest) y descarga **`Sarela-Tools-Setup-3.5.0.exe`**.
+1. Entra en [**Releases**](../../releases/latest) y descarga **`Sarela-Tools-Setup-3.6.0.exe`**.
 2. Ábrelo y elige:
    - **Instalar** (o **Actualizar**, si ya la tienes): se instala en Archivos de programa, con acceso en el menú Inicio y en «Aplicaciones instaladas».
    - **Portable**: elige una carpeta (por ejemplo, un USB). No se instala nada en Windows y los datos se guardan junto al programa.
@@ -30,7 +30,7 @@
 
 > **Aviso de Windows SmartScreen:** el programa no está firmado digitalmente, así que Windows puede mostrar «Windows protegió su PC». Pulsa **Más información › Ejecutar de todas formas**.
 
-**Si ya tienes la 3.0:** la app te avisará de la 3.5 y se actualiza sola; también puedes abrir el instalador y elegir **Actualizar**.
+**Si ya tienes la 3.0 o la 3.5:** la app te avisará de la 3.6 y se actualiza sola; también puedes abrir el instalador y elegir **Actualizar**.
 
 **Si tienes la versión 2.0:** descarga el instalador y elige **Actualizar** (si la tenías instalada) o **Portable** con la **misma carpeta** donde estaba (si la usabas desde un zip o un USB). Tus datos se conservan.
 
@@ -51,8 +51,8 @@
 | **Programas** | Desinstalar uno o varios y buscar sus restos, quitar las preinstaladas, actualizar con winget (y **instalar winget** si falta), catálogo e instalación de equipos nuevos, qué arranca con Windows y cuánto tarda, extensiones y **notificaciones de webs** de los navegadores (quitar las de anuncios y estafas), restablecer navegadores y **licencias** que caducan (Windows, Office, Microsoft 365, antivirus y las que apuntes). |
 | **Hardware** | **Monitor** en vivo (procesador, memoria, gráfica, discos y red), historial de uso con alertas, temperaturas y ventiladores, batería a fondo; prueba de pantalla, teclado, altavoces, micrófono y cámara; pruebas de procesador y memoria; asesor de ampliación; impresoras y controladores (copia, limpieza y actualización). |
 | **Archivos y discos** | Qué ocupa espacio (con mapa de carpetas), duplicados, carpetas vacías, accesos rotos, copia y migración a otro equipo, copia espejo programada, correo de Outlook, recuperar archivos borrados, salud SMART, comprobar errores, optimizar unidades, velocidad del disco, formatear (también FAT32 de más de 32 GB), clonar discos, **USB de arranque** (con **Windows 11 personalizado**: sin TPM ni procesador compatible, sin cuenta Microsoft, cuenta local y sin cifrado automático), ISO, desbloquear archivos, hash y borrado seguro. |
-| **Red** | Equipos de la red y **mapa de la red** dentro de la app (con nombre e icono para cada aparato), carpetas compartidas, conexiones, latencia, cortes, puertos del router, **cable y puerto** (paquetes dañados), test de velocidad de internet y entre equipos, WiFi (redes, historial, **mapa de cobertura** por habitaciones, zona WiFi), adaptadores, DNS, hosts, ping y DNS, calculadora de subredes, asistencia remota, informe de red y **ficha para cambiar de router**. |
-| **Técnico** | Para talleres y técnicos: plantillas de intervención con medición antes y después, **trabajos con número de orden y estado** (recibido, presupuesto, piezas, listo, entregado), **resguardo de entrada firmado**, avisos al cliente por WhatsApp o correo, hoja de trabajo y entrega con IVA y garantía, clientes, informes en PDF con tu marca, claves de licencia, garantía del fabricante, inventario, modo USB y una **guía de comandos de Windows** (182 comandos para instalar, arrancar y reparar Windows; los que solo consultan o reparan se **ejecutan desde la app** y muestran el resultado). |
+| **Red** | Equipos de la red y **mapa de la red** dentro de la app, con la **ficha de cada aparato** (ubicación, modelo, VLAN, DHCP, WiFi e invitados, DMZ, HSRP/VRRP, acceso de administración con las contraseñas cifradas…), **varias redes guardadas** (una por cliente o sitio, con su último mapa), clic derecho para abrir su administración e **informe de red** con el inventario para el cliente; carpetas compartidas, conexiones, latencia, cortes, puertos del router, **cable y puerto** (paquetes dañados), test de velocidad de internet y entre equipos, WiFi (redes, historial, **mapa de cobertura** por habitaciones, zona WiFi), adaptadores, DNS, hosts, ping y DNS, calculadora de subredes, asistencia remota y **ficha para cambiar de router**. |
+| **Técnico** | Para talleres y técnicos: plantillas de intervención con medición antes y después, **trabajos con número de orden y estado** (recibido, presupuesto, piezas, listo, entregado), **resguardo de entrada firmado**, avisos al cliente por WhatsApp o correo, hoja de trabajo y entrega con IVA y garantía, clientes (con el esquema y el inventario de **su red** en su informe), informes en PDF con tu marca, claves de licencia, garantía del fabricante, inventario, modo USB y una **guía de comandos de Windows** (182 comandos para instalar, arrancar y reparar Windows; los que solo consultan o reparan se **ejecutan desde la app** y muestran el resultado). |
 | **Historial y Ajustes** | Lo que se ha hecho con la app; tema claro u oscuro, nueve idiomas, qué limpiar (exclusiones, carpetas propias y cookies), exportar e importar la configuración, línea de comandos y buscador de funciones con Ctrl+K (también por síntomas: «va lento», «virus», «se corta»). |
 
 ## Capturas
@@ -107,9 +107,9 @@ Dudas, fallos o sugerencias: **dgira.tools@gmail.com** o en la pestaña [Issues]
 <details>
 <summary><b>English</b></summary>
 
-**Sarela Tools** is a free all-in-one toolkit for Windows 10 and 11: Quick Scan with favorites and recent screens, custom and system cleanup (50+ apps and browsers), cloud space saver (OneDrive, iCloud Drive, Dropbox, Box…), registry cleaner with optional backup, adware cleaner, uninstaller with leftovers search, winget updates (it installs winget if missing), browser notification cleanup, startup manager, reversible privacy and performance tweaks, «My PC is acting up» guided troubleshooting, repairs, timeline of what happened, a Security section (score, ransomware protection, BitLocker, vulnerable programs, digital certificates, home network review), hardware tests and temperatures, live monitor, disk tools (format, SMART, file recovery, clone, bootable USB with a customized Windows 11: no TPM/CPU checks, local account), network tools (network map, network security review, WiFi coverage map, cable and port errors, router-change sheet, speed test, subnet calculator) and a full toolkit for repair shops (job orders with status, signed intake receipts, customer notices by WhatsApp or email, branded PDF reports, VAT and warranty, Windows command guide that runs the safe commands and shows their output). The interface is available in Spanish, Catalan, Galician, Basque, English, Portuguese, French, Italian and German.
+**Sarela Tools** is a free all-in-one toolkit for Windows 10 and 11: Quick Scan with favorites and recent screens, custom and system cleanup (50+ apps and browsers), cloud space saver (OneDrive, iCloud Drive, Dropbox, Box…), registry cleaner with optional backup, adware cleaner, uninstaller with leftovers search, winget updates (it installs winget if missing), browser notification cleanup, startup manager, reversible privacy and performance tweaks, «My PC is acting up» guided troubleshooting, repairs, timeline of what happened, a Security section (score, ransomware protection, BitLocker, vulnerable programs, digital certificates, home network review), hardware tests and temperatures, live monitor, disk tools (format, SMART, file recovery, clone, bootable USB with a customized Windows 11: no TPM/CPU checks, local account), network tools (network map with a record for every device, several saved networks per customer or site, network report with the inventory, network security review, WiFi coverage map, cable and port errors, router-change sheet, speed test, subnet calculator) and a full toolkit for repair shops (job orders with status, signed intake receipts, customer notices by WhatsApp or email, branded PDF reports, VAT and warranty, Windows command guide that runs the safe commands and shows their output). The interface is available in Spanish, Catalan, Galician, Basque, English, Portuguese, French, Italian and German.
 
-**Download:** get `Sarela-Tools-Setup-3.5.0.exe` from [Releases](../../releases/latest) and choose *Install* or *Portable*. Already on 3.0? The app offers the update itself. Coming from 2.0? Run the installer and choose *Update* (installed copy) or *Portable* with the same folder: your data is kept. The program is not code-signed, so SmartScreen may warn you: click *More info › Run anyway*. Requires .NET Framework 4.8 (included in Windows 10 1903+ and Windows 11).
+**Download:** get `Sarela-Tools-Setup-3.6.0.exe` from [Releases](../../releases/latest) and choose *Install* or *Portable*. Already on 3.0 or 3.5? The app offers the update itself. Coming from 2.0? Run the installer and choose *Update* (installed copy) or *Portable* with the same folder: your data is kept. The program is not code-signed, so SmartScreen may warn you: click *More info › Run anyway*. Requires .NET Framework 4.8 (included in Windows 10 1903+ and Windows 11).
 
 Free to use, not open source. See [LICENSE.txt](LICENSE.txt) (the Spanish [LICENCIA.txt](LICENCIA.txt) is the binding version). Support: [PayPal](https://www.paypal.com/donate/?hosted_button_id=J4XZEFA6BLBMW) · Contact: dgira.tools@gmail.com
 
